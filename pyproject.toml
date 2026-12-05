@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mesh-eightview-qa"
+version = "0.1.0"
+description = "Headless Blender 8-view contact sheet renderer and geometry validator for AI-generated & game-ready 3D assets."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+  {name = "Anderson", email = "242236647+AndersonNDZ@users.noreply.github.com"}
+]
+keywords = ["blender", "3d", "gamedev", "qa", "gltf", "fbx", "ai-3d", "validation"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Multimedia :: Graphics :: 3D Modeling",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = [
+  "Pillow>=10.0.0",
+]
+
+[project.scripts]
+mesh-eightview-qa = "mesh_eightview_qa.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/AndersonNDZ/mesh-eightview-qa"
+Repository = "https://github.com/AndersonNDZ/mesh-eightview-qa"
+Showcase = "https://andersonndz.github.io/"
+
+[tool.setuptools.packages.find]
+where = ["src"]
